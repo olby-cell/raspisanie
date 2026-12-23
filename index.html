@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Расписание уроков для Android</title>
+<meta name="description" content="Какой сейчас урок, в каком кабинете и сколько до звонка. Приложение и виджет для Android.">
+<link rel="icon" href="icon.svg">
+<style>
+:root{--bg:#f1f4f3;--text:#17211e;--muted:#52605b;--accent:#0b6b57;--on:#fff;--line:#d3dcd8;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#101513;--text:#e8efec;--muted:#9daba6;--accent:#7fd6bf;--on:#06281f;--line:#2a3431}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--text);font:18px/1.55 system-ui,"Segoe UI",Roboto,sans-serif}
+main{max-width:1040px;margin:auto;padding:0 24px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding:64px 0 72px}
+h1{font-size:clamp(2.3rem,6vw,3.9rem);line-height:1.06;letter-spacing:-.025em;font-weight:700;text-wrap:balance}
+.lead{margin:22px 0 32px;font-size:1.2rem;color:var(--muted);max-width:32em}
+.get{display:inline-block;background:var(--accent);color:var(--on);text-decoration:none;font-weight:600;font-size:1.15rem;padding:16px 30px;border-radius:16px}
+.get:hover{filter:brightness(1.08)}
+.get:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.meta{margin-top:14px;color:var(--muted);font-size:1rem}
+.shot{justify-self:center;width:min(100%,340px);border-radius:32px;display:block;border:1px solid var(--line);height:auto}
+section{border-top:1px solid var(--line);padding:52px 0}
+h2{font-size:1.75rem;line-height:1.2;letter-spacing:-.01em;margin-bottom:26px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:26px 56px}
+dt{font-weight:600}
+dd{color:var(--muted)}
+ol{padding-left:1.3em;max-width:40em}
+li{padding:6px 0 6px 6px}
+li::marker{color:var(--accent);font-weight:700}
+.note{margin-top:22px;color:var(--muted);max-width:40em}
+@media (max-width:760px){.hero{grid-template-columns:1fr;gap:44px;padding:40px 0 52px}dl{grid-template-columns:1fr}section{padding:40px 0}}
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <div>
+      <h1>Какой урок, какой кабинет, сколько до звонка</h1>
+      <p class="lead">Расписание класса в телефоне: с отсчётом времени, домашними заданиями и виджетом на главном экране.</p>
+      <a class="get" href="raspisanie-2.5.apk" download>Скачать для Android</a>
+      <p class="meta">Версия <span id="version">2.5</span>. Нужен Android 8 или новее.</p>
+    </div>
+    <img class="shot" src="screen.png" width="720" height="900" alt="Экран приложения: идёт биология в кабинете 307, показан отсчёт до звонка">
+  </div>
+
+  <section>
+    <h2>Что внутри</h2>
+    <dl>
+      <div><dt>Виджет</dt><dd>Все уроки дня с кабинетами. Дни листаются стрелками.</dd></div>
+      <div><dt>Домашние задания</dt><dd>Записываются к уроку и видны рядом с ним.</dd></div>
+      <div><dt>Замены</dt><dd>Урок можно изменить, отменить или добавить на день или навсегда.</dd></div>
+      <div><dt>Напоминания</dt><dd>Предмет и кабинет за 5, 10 или 15 минут до звонка.</dd></div>
+      <div><dt>Две группы</dt><dd>Свои кабинеты и предметы для каждой группы.</dd></div>
+      <div><dt>Отправка в чат</dt><dd>Расписание за любой период, вместе с заданиями.</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Как установить</h2>
+    <ol>
+      <li>Нажмите «Скачать для Android» и откройте скачанный файл.</li>
+      <li>Если телефон спросит, разрешите браузеру устанавливать приложения.</li>
+      <li>Нажмите «Установить» и выберите свою группу.</li>
+    </ol>
+    <p class="note">Дальше приложение само сообщит о новой версии. Задания, замены и настройки хранятся на вашем телефоне и при обновлении не пропадают.</p>
+  </section>
+</main>
+</body>
+</html>
